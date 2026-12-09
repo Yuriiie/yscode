@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yscode.pages.dev/sitemap.xml
